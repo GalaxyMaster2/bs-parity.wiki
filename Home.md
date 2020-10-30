@@ -49,5 +49,3 @@ Below the preview window are a selection of parameters that can help make your e
 For a quick recap on mapping with flow / respecting parity by BSMG, see [here](https://bsmg.wiki/mapping/basic-mapping.html#do-mapping-with-flow)
 
 An error message is triggered when two consecutive notes require a wrist movement in the same direction as each other, which would mean that wrist-based players would need to reset their wrist to make both hits. Parity issues are flagged as either yellow warnings (some players may not be able to read or play a given pattern) or red warnings (a wrist reset is necessary). Clicking on an issue message will scroll the preview window to the error so that you can quickly see where it lies within the map. In the case of errors, the time required for a wrist reset will also be displayed, to help you make the judgement of how quickly a wrist reset needs to be performed if necessary.
-
-Dots are handled as extensions of the previous note (the algorithm assumes all dots are part of a slider), so if it is finding strange errors around dots this may be the culprit (although an argument can be made that mapping with dots may not be ideal regardless)

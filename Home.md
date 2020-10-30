@@ -49,3 +49,8 @@ Below the preview window are a selection of parameters that can help make your e
 For a quick recap on mapping with flow / respecting parity by BSMG, see [here](https://bsmg.wiki/mapping/basic-mapping.html#do-mapping-with-flow)
 
 An error message is triggered when two consecutive notes require a wrist movement in the same direction as each other, which would mean that wrist-based players would need to reset their wrist to make both hits. Parity issues are flagged as either yellow warnings (some players may not be able to read or play a given pattern) or red warnings (a wrist reset is necessary). Clicking on an issue message will scroll the preview window to the error so that you can quickly see where it lies within the map. In the case of errors, the time required for a wrist reset will also be displayed, to help you make the judgement of how quickly a wrist reset needs to be performed if necessary.
+
+***
+
+## Limitations
+The algorithms used to determine errors and warnings are not perfect. While they will give the correct result almost all the time, there are still cases in which they can get it wrong. Particularly bomb resets and bomb movement are not always detected correctly. If you see strange errors or warnings around bombs, that could be the cause.
